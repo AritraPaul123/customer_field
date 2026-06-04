@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1087938077066",
+    "project_id": "ushika-customer-field",
+    "storage_bucket": "ushika-customer-field.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087938077066:android:7b904075a1f1da77006873",
+        "android_client_info": {
+          "package_name": "com.example.customer_field"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5a1tEr09Uh4sUZ6Bvp2TlY9g-2I7xGeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087938077066:android:019e90e3cc69de33006873",
+        "android_client_info": {
+          "package_name": "com.lktsolutions.ushika"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5a1tEr09Uh4sUZ6Bvp2TlY9g-2I7xGeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,18 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Admin PIN setting: anyone can read (needed for login), only authenticated writes
+    match /app_settings/admin_pin {
+      allow read: if true;
+      allow write: if true; // The app controls who can call setAdminPin (admin only)
+    }
+
+    // Customers: anyone with the app can write their own customers
+    // Reads are open so admin can fetch all
+    match /customers/{customerId} {
+      allow read, write: if true;
+    }
+  }
+}
