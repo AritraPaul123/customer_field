@@ -1,17 +1,8 @@
-# customer_field
+Ushika Field Visit (Customer Location Manager) is a robust Flutter mobile application designed to streamline field operations and customer location tracking. Developed by LKT Solutions, the app empowers field agents with mapping tools and real-time syncing capabilities to efficiently log visits and manage client data on the go.
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+✨ Key Features:
+🗺️ Location & Mapping: Interactive Google Maps integration with precise geolocation and geocoding for pinpointing customer addresses.
+☁️ Cloud & Local Sync: Uses Firebase Firestore for real-time cloud data syncing and sqflite for robust offline local storage.
+📷 Media & File Handling: Built-in support for capturing images and selecting files directly from the device.
+📊 Data Export: Easily generate and share reports in CSV format.
+🔗 Web Integration: In-app web views for seamless access to external portals or documentation.
